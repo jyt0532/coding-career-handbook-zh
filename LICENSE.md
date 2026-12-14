@@ -5,6 +5,7 @@
 本 repo `chapters/` 中的譯文，翻譯自 Shawn Wang (swyx) 所著的《The Coding Career Handbook》。
 
 - 原作：The Coding Career Handbook by Shawn Wang (swyx), licensed CC BY 4.0
+- 原作版權聲明：Copyright (c) 2020-2026 Shawn Wang
 - 原作網址：<https://learninpublic.org/>
 - 原作授權：Creative Commons Attribution 4.0 International（CC BY 4.0）
   - 授權摘要：<https://creativecommons.org/licenses/by/4.0/deed.zh-hant>
@@ -14,6 +15,10 @@
 本譯文同樣以 CC BY 4.0 授權釋出。使用或改作本譯文時，請同時標明原作者 Shawn Wang (swyx) 與本譯本。
 
 本譯本與原作者無關，並未經原作者審閱或背書。
+
+## 免責聲明
+
+依 CC BY 4.0 授權條款第 5 條，原作與本譯本皆「按現狀」提供，不附任何形式的擔保。詳見[授權條款全文](https://creativecommons.org/licenses/by/4.0/legalcode.en)。
 
 ## 不在授權範圍內的內容
 

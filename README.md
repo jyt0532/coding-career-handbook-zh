@@ -4,7 +4,7 @@
 
 這本書不教語法和演算法，講的是寫程式以外的那些事：怎麼找到第一份工作、怎麼從初階工程師成長為資深工程師，以及怎麼靠公開學習（Learn in Public）累積作品、人脈和機會。
 
-- 原書作者：Shawn Wang (swyx)
+- 原書作者：Shawn Wang (swyx)，Copyright (c) 2020-2026 Shawn Wang
 - 原書網站：<https://learninpublic.org/>（免費線上閱讀，另有 EPUB、PDF、有聲書）
 - 原書原始碼：<https://forge.smol.ai/swyx/codingcareer>
 - 翻譯依據的原文版本：commit `a87982e`（2026 年 12 月）

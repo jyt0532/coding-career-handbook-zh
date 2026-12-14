@@ -1,4 +1,4 @@
-> 本文譯自 Shawn Wang (swyx)《The Coding Career Handbook》〈Preface: Real Talk〉，原文以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。本譯文為繁體中文翻譯，內容有經過翻譯改寫。[原文連結](https://learninpublic.org/chapters/preface.html)
+> 本文譯自 Shawn Wang (swyx)《The Coding Career Handbook》〈Preface: Real Talk〉，原文 © 2020–2026 Shawn Wang，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。本譯文為繁體中文翻譯，內容有經過翻譯改寫。[原文連結](https://learninpublic.org/chapters/preface.html)
 
 # 序言：說點真心話
 

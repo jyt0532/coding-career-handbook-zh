@@ -1,4 +1,4 @@
-> 本文譯自 Shawn Wang (swyx)《The Coding Career Handbook》〈From Junior to Senior〉，原文以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。本譯文為繁體中文翻譯，內容有經過翻譯改寫。原書的圖片有些屬於第三方或來源未明，本譯本一律不收錄，改用文字說明圖的內容；要看圖請見[原文](https://learninpublic.org/chapters/careers-junior-to-senior.html)。
+> 本文譯自 Shawn Wang (swyx)《The Coding Career Handbook》〈From Junior to Senior〉，原文 © 2020–2026 Shawn Wang，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。本譯文為繁體中文翻譯，內容有經過翻譯改寫。原書的圖片有些屬於第三方或來源未明，本譯本一律不收錄，改用文字說明圖的內容；要看圖請見[原文](https://learninpublic.org/chapters/careers-junior-to-senior.html)。
 
 # 從初階到資深（From Junior to Senior）
 
