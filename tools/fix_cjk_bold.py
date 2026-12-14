@@ -54,6 +54,8 @@ def check(line):
             bad.append(m.group(0))
         if is_punct(inner[0]) and not (is_space(before) or is_punct(before)):
             bad.append(m.group(0))
+    if "****" in line:
+        bad.append("adjacent bold spans (****): split them by hand")
     return bad
 
 
